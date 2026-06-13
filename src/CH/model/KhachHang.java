@@ -1,0 +1,47 @@
+package CH.model;
+
+public class KhachHang {
+    private String maKH;
+    private String tenKH;
+    private String theLoai;
+    private String gioiTinh;
+    private String soDienThoai;
+    private String diaChi;
+
+    public KhachHang() {
+    }
+
+    public KhachHang(String maKH, String tenKH, String theLoai, String gioiTinh, String soDienThoai, String diaChi) {
+        this.maKH = maKH;
+        this.tenKH = tenKH;
+        this.theLoai = theLoai;
+        this.gioiTinh = gioiTinh;
+        this.soDienThoai = soDienThoai;
+        this.diaChi = diaChi;
+    }
+
+    // Getters and Setters
+    public String getMaKH() { return maKH; }
+    public void setMaKH(String maKH) { this.maKH = maKH; }
+
+    public String getTenKH() { return tenKH; }
+    public void setTenKH(String tenKH) { this.tenKH = tenKH; }
+
+    public String getTheLoai() { return theLoai; }
+    public void setTheLoai(String theLoai) { this.theLoai = theLoai; }
+
+    public String getGioiTinh() { return gioiTinh; }
+    public void setGioiTinh(String gioiTinh) { this.gioiTinh = gioiTinh; }
+
+
+    public String getSoDienThoai() { return soDienThoai; }
+    public void setSoDienThoai(String soDienThoai) { this.soDienThoai = soDienThoai; }
+
+    public String getDiaChi() { return diaChi; }
+    public void setDiaChi(String diaChi) { this.diaChi = diaChi; }
+
+   
+    public Object[] toObjectArray() {
+        return new Object[]{maKH, tenKH, theLoai, gioiTinh, soDienThoai, diaChi};
+    }
+}
